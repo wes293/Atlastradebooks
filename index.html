@@ -1,1 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlas Financial & Bookkeeping | Financial Clarity for the Trades</title>
+  <style>
+    :root {
+      --navy: #0f172a;
+      --slate: #1e293b;
+      --amber: #d97706;
+      --amber-hover: #b45309;
+      --bg: #f8fafc;
+      --text: #334155;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { line-height: 1.6; color: var(--text); background: var(--bg); }
+    
+    /* Navigation */
+    nav { background: var(--navy); padding: 1rem 1.5rem; border-bottom: 1px solid #334155; position: sticky; top: 0; z-index: 100; }
+    .nav-inner { max-width: 1000px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .logo { color: #fff; font-weight: 700; font-size: 1.2rem; letter-spacing: 0.5px; }
+    .logo span { color: var(--amber); }
+    .nav-links a { color: #cbd5e1; text-decoration: none; margin-left: 1.5rem; font-size: 0.95rem; font-weight: 500; }
+    .nav-links a:hover { color: #fff; }
 
+    /* Hero Section */
+    header { background: linear-gradient(135deg, var(--navy) 0%, var(--slate) 100%); color: #fff; padding: 5rem 1.5rem; text-align: center; }
+    header .badge { display: inline-block; background: rgba(217, 119, 6, 0.2); color: #fbbf24; border: 1px solid rgba(251, 191, 36, 0.4); padding: 0.3rem 0.85rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 1.25rem; }
+    header h1 { font-size: 2.6rem; line-height: 1.2; max-width: 780px; margin: 0 auto 1rem; }
+    header p { font-size: 1.15rem; color: #cbd5e1; max-width: 650px; margin: 0 auto 2rem; }
+    .btn { display: inline-block; background: var(--amber); color: #fff; padding: 0.85rem 1.75rem; text-decoration: none; border-radius: 6px; font-weight: 600; font-size: 1rem; transition: background 0.2s; }
+    .btn:hover { background: var(--amber-hover); }
+
+    /* Layout & Sections */
+    main { max-width: 1000px; margin: 3rem auto; padding: 0 1.5rem; }
+    section { background: #fff; padding: 2.5rem; border-radius: 10px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); margin-bottom: 2.5rem; border: 1px solid var(--border); }
+    h2 { color: var(--navy); font-size: 1.75rem; margin-bottom: 0.75rem; }
+    .section-sub { color: #64748b; margin-bottom: 1.75rem; font-size: 1.05rem; }
+
+    /* Grids & Cards */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.5rem; }
+    .card { background: var(--bg); padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border); border-top: 4px solid var(--amber); }
+    .card h3 { color: var(--navy); margin-bottom: 0.5rem; font-size: 1.2rem; }
+    .card ul { margin-top: 0.75rem; padding-left: 1.2rem; }
+    .card li { margin-bottom: 0.4rem; font-size: 0.95rem; }
+
+    /* Trades Banner */
+    .trades-list { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1rem; }
+    .trade-tag { background: #f1f5f9; color: var(--navy); padding: 0.4rem 0.9rem; border-radius: 6px; font-size: 0.9rem; font-weight: 600; border: 1px solid #cbd5e1; }
+
+    /* Why Us / Two Column */
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; align-items: center; }
+    .highlight-box { background: var(--navy); color: #fff; padding: 2rem; border-radius: 8px; }
+    .highlight-box h3 { color: #fbbf24; margin-bottom: 0.75rem; }
+    .highlight-box p { color: #e2e8f0; font-size: 0.95rem; }
+
+    /* Contact */
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+    .contact-item { background: var(--bg); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border); }
+    .contact-item strong { display: block; color: var(--navy); margin-bottom: 0.25rem; }
+    .contact-item a { color: var(--amber-hover); text-decoration: none; font-weight: 600; }
+    .contact-item a:hover { text-decoration: underline; }
+
+    footer { text-align: center; padding: 2rem 1.5rem; color: #64748b; font-size: 0.9rem; border-top: 1px solid var(--border); background: #fff; }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      section { padding: 1.75rem; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <div class="logo">ATLAS <span>FINANCIAL & BOOKKEEPING</span></div>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#trades">Who We Serve</a>
+        <a href="#approach">Our Approach</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <div class="badge">Built for Contractors &amp; Trade Businesses</div>
+    <h1>Know Your Numbers. Protect Your Margins. Plan Your Growth.</h1>
+    <p>Atlas Financial &amp; Bookkeeping delivers clean monthly books, job-cost clarity, and forward-looking financial projections so you can run your crew with confidence.</p>
+    <a href="#contact" class="btn">Schedule a Free Consultation</a>
+  </header>
+
+  <main>
+    <section id="services">
+      <h2>Core Services</h2>
+      <p class="section-sub">Stop guessing what is left after materials, labor, and overhead. We handle the numbers behind your jobs.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Trade-Focused Bookkeeping</h3>
+          <p>Accurate, up-to-date books structured around how contracting businesses actually operate.</p>
+          <ul>
+            <li>Monthly transaction categorization &amp; bank reconciliation</li>
+            <li>Job-level income, material, and subcontractor tracking</li>
+            <li>Clean P&amp;L and Balance Sheet reports ready for tax time</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Financial Projections &amp; Forecasting</h3>
+          <p>Look ahead instead of just looking in the rearview mirror.</p>
+          <ul>
+            <li>12-month cash flow forecasts to navigate seasonal swings</li>
+            <li>Break-even analysis for new trucks, equipment, or hires</li>
+            <li>Pricing and gross-margin modeling per job type</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Catch-Up &amp; Cleanup</h3>
+          <p>Behind on receipts or untangling mixed business and personal expenses? We get you back on solid ground.</p>
+          <ul>
+            <li>Historical ledger reconstruction and reconciliation</li>
+            <li>Chart of accounts tailored for field-service workflows</li>
+            <li>Seamless handoff to your CPA at year-end</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="trades">
+      <h2>Built for the Trades</h2>
+      <p class="section-sub">We understand progress billing, deposit tracking, material spikes, and seasonal demand across residential and commercial trades.</p>
+      <div class="trades-list">
+        <span class="trade-tag">HVAC &amp; Refrigeration</span>
+        <span class="trade-tag">Plumbing</span>
+        <span class="trade-tag">Electrical</span>
+        <span class="trade-tag">General Contracting &amp; Remodeling</span>
+        <span class="trade-tag">Windows, Doors &amp; Glazing</span>
+        <span class="trade-tag">Roofing &amp; Exteriors</span>
+        <span class="trade-tag">Landscaping &amp; Hardscaping</span>
+        <span class="trade-tag">Specialty Installers</span>
+      </div>
+    </section>
+
+    <section id="approach">
+      <div class="two-col">
+        <div>
+          <h2>Why Financial Projections Matter</h2>
+          <p style="margin-bottom: 1rem;">Many profitable trade businesses still feel cash-strapped because deposits, supplier invoices, and payroll hit at different times.</p>
+          <p>At <strong>Atlas Financial &amp; Bookkeeping</strong>, we pair rock-solid historical bookkeeping with practical forward projections—helping you see upcoming cash bottlenecks before they happen and know exactly when you can afford your next hire or truck.</p>
+        </div>
+        <div class="highlight-box">
+          <h3>Operator-Minded Financial Clarity</h3>
+          <p>No confusing accounting jargon. Every month, you get plain-English takeaways showing where your money went, which jobs drove real profit, and what your next 90 to 365 days look like.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Get in Touch</h2>
+      <p class="section-sub">Reach out to discuss your current books, clean up a backlog, or map out your financial projections for the year ahead.</p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <strong>Email Us</strong>
+          <a href="mailto:[info@atlasbookkeeping.com]">[info@atlasbookkeeping.com]</a>
+        </div>
+        <div class="contact-item">
+          <strong>Call or Text</strong>
+          <a href="tel:[+15551234567]">[(555) 123-4567]</a>
+        </div>
+        <div class="contact-item">
+          <strong>Service Area</strong>
+          <span>Reno, NV &amp; Remote Nationwide</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Atlas Financial &amp; Bookkeeping. All rights reserved.
+  </footer>
+
+</body>
+</html>
